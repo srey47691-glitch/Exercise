@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>grid.html</title>
+    <link rel="stylesheet" href="../src/output.css" />
+  </head>
+  <body>
+    <!--drid container-->
+    <section
+      class="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-colos-4 h-60 gap-4"
+    >
+      <div
+        class="bg-blue-600 text-lg sm:text-xl lg:text-2xl text-green-600 sm:text-green-700 md:text-blue-600 lg:text-red-600"
+      >
+        item
+      </div>
+      <div class="bg-sky-600">item</div>
+      <div class="bg-blue-600">item</div>
+      <div class="bg-sky-600">item</div>
+      <div class="bg-blue-600">item</div>
+      <div class="bg-sky-600">item</div>
+      <div class="bg-blue-600">item</div>
+      <div class="bg-sky-600">item</div>
+      <div class="bg-blue-600">item</div>
+      <div class="bg-sky-600 col-span-3 grid grid-cols-sugrid">
+        <div class="bg-blue-600 col-start-2">item</div>
+      </div>
+    </section>
+  </body>
+</html>
